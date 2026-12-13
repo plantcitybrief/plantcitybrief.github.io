@@ -72,6 +72,8 @@ td a{color:var(--mute);font-size:13px}
 .mailbox .l{font-size:14px;color:#5e5751;font-weight:600}
 .mailbox .v{font-size:clamp(18px,2.4vw,24px);font-weight:800;overflow-wrap:anywhere;margin:2px 0 12px}
 .btn{display:inline-block;background:#191512;color:#fff;text-decoration:none;font-weight:700;padding:12px 18px;font-size:16px}
+.about h3{margin-bottom:14px}.abgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 48px}.abgrid p{margin:0;font-size:17px}
+@media(max-width:860px){.abgrid{grid-template-columns:minmax(0,1fr)}}
 .fine{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
 .fine h3{font-size:19px}
 .fine p{margin:0;font-size:16px;color:var(--mute)}
@@ -84,7 +86,7 @@ footer.band{border-top:3px solid var(--rule);font:500 14px/1.5 Archivo,sans-seri
 
 <header class="band"><div class="wrap top">
   <a class="mark" href="#top"><svg viewBox="0 0 26 30" aria-hidden="true"><path d="M13 29C5 24 1 17 1.5 11.5 2 7 6 5 13 5s11 2 11.5 6.5C25 17 21 24 13 29Z" fill="var(--red)"/><path d="M7 6c2-3 4-4 6-4s4 1 6 4c-2 0-4-.5-6 1-2-1.5-4-1-6-1Z" fill="var(--green)"/><g fill="#fff" opacity=".85"><circle cx="9" cy="12" r="1"/><circle cx="15" cy="11" r="1"/><circle cx="12" cy="17" r="1"/><circle cx="18" cy="16" r="1"/><circle cx="8" cy="19" r="1"/><circle cx="14" cy="23" r="1"/></g></svg>The Plant City Brief</a>
-  <nav><a href="#latest">Latest</a><a href="#passed">What passed</a><a href="#how">How it's made</a><a href="#subscribe">Subscribe</a></nav>
+  <nav><a href="#latest">Latest</a><a href="#passed">What passed</a><a href="#how">How it's made</a><a href="#subscribe">Subscribe</a><a href="#about">About</a></nav>
 </div></header>
 
 <section class="band" id="top"><div class="wrap hero">
@@ -137,8 +139,15 @@ footer.band{border-top:3px solid var(--rule);font:500 14px/1.5 Archivo,sans-seri
   <div class="mailbox"><div class="l">Email the word “Subscribe” to</div><div class="v">plantcitybrief@gmail.com</div><a class="btn" href="mailto:plantcitybrief@gmail.com?subject=Subscribe&body=Subscribe">Write the email</a></div>
 </div></section>
 
+<section class="band" id="about" style="padding-bottom:0"><div class="wrap about">
+  <h3>About the Brief</h3>
+  <div class="abgrid">
+    <p>The Plant City Brief is an independent project by Steven Hollenkamp, a Plant City resident. It started from a simple observation: local government shapes daily life more than anything in Washington, but almost nobody has three hours on a Monday night to watch a Commission meeting. Steven also serves as Plant City's representative on the Hillsborough TPO Citizens Advisory Committee.</p>
+    <p><b>How it's made.</b> An AI system reads the agenda packets and the meeting recording from the City Clerk and drafts each episode, and an AI voice narrates it. Every clip is the actual meeting audio, every fact is checked against the public record before release, and Steven reviews each episode before it goes out.</p>
+  </div>
+</div></section>
 <section class="band"><div class="wrap fine">
-  <div><h3>Independent</h3><p>The Plant City Brief is not affiliated with the City of Plant City, the CRA or the Hillsborough TPO, and takes no position on what the Commission should do.</p></div>
+  <div><h3>Independent</h3><p>The Plant City Brief is not affiliated with the City of Plant City, the CRA or the Hillsborough TPO, and takes no position on what the Commission should do, and accepts no advertising.</p></div>
   <div><h3>Corrections</h3><p>Spot an error? Email plantcitybrief@gmail.com with “Correction” in the subject. Fixes are made quickly and noted on the episode.</p></div>
   <div><h3>Sources</h3><p><a href="https://plantcity.civicweb.net/document/22014/">Midtown</a>, <a href="https://plantcity.civicweb.net/document/22017/">Wilder donation</a>, <a href="https://plantcity.civicweb.net/document/22007/">PC/CPA 25-05</a>, <a href="https://plantcity.civicweb.net/document/21993/">CDBG-DR grant</a>. Meeting audio from the City Clerk.</p></div>
 </div></section>
